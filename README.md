@@ -1,2 +1,2 @@
 # Thesis
-ESC Sliding Mode Control V1
+ESC Sliding Mode Control
